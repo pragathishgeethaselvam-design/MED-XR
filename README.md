@@ -54,12 +54,12 @@ MED-XR aims to make medical education more interactive, engaging, and accessible
 
 | Name | Roll Number | Role |
 |---|---|---|
-| RUDRESH AN | To be added | AR Anatomy Learning |
-| S PRANESH | To be added | AR Anatomy Learning |
-| PRAGATHISH P | To be added | VR Medical Simulation |
-| ANAKA AS | To be added | VR Medical Simulation |
-| PRANESH M | To be added | Hardware Controller and Gamification |
-| DIVYA K | To be added | Hardware Controller and Gamification |
+| RUDRESH AN | 7376251CS373 | AR Anatomy Learning |
+| S PRANESH | 7376252AD299 | AR Anatomy Learning |
+| PRAGATHISH P | 7376252IT277 | VR Medical Simulation |
+| ANAKA AS | 7376252IT277 | VR Medical Simulation |
+| PRANESH M | 7376252AD274 | Hardware Controller and Gamification |
+| DIVYA K | 7376252IT153 | Hardware Controller and Gamification |
 
 ## How to Run
 
